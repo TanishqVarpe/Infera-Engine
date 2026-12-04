@@ -1,5 +1,5 @@
 from langchain_core.messages import HumanMessage
-from core.models import get_groq_llm
+from core.models import get_openrouter_llm
 from core.tools.search import web_search
 
 
@@ -7,9 +7,9 @@ def run_research_agent(topic: str, questions: list[str]) -> str:
     """
     Research Agent (stable version)
     - Manually runs web search for each question
-    - Then asks Groq to synthesize the findings
+    - Then asks OpenRouter to synthesize the findings
     """
-    llm = get_groq_llm()
+    llm = get_openrouter_llm()
     collected_info = []
 
     for question in questions:
@@ -24,7 +24,7 @@ def run_research_agent(topic: str, questions: list[str]) -> str:
             f"### Research Question\n{question}\n\n### Search Results\n{search_result}\n"
         )
 
-    # 2. Synthesize with Groq
+    # 2. Synthesize with OpenRouter
     synthesis_prompt = f"""You are an expert intelligence researcher.
 Using the search results below, write a clear, factual research brief (300–400 words).
 

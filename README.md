@@ -113,7 +113,7 @@ Infera-Engine/
 ### Backend
 
 - Python
-- FastAPI
+- Streamlit
 
 ### Agent Orchestration
 
@@ -121,8 +121,8 @@ Infera-Engine/
 
 ### Language Models
 
-- Groq API
-- Llama 3
+- OpenRouter API
+- Ollama (local models)
 
 ### Knowledge Representation
 
@@ -130,10 +130,33 @@ Infera-Engine/
 
 ### Frontend
 
-- React
-- TypeScript
+- Streamlit
 
 ---
+
+## Setup
+
+Create and activate a virtual environment, then install the dependencies:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Copy `.env.example` to `.env`, then set your OpenRouter API key:
+
+```bash
+cp .env.example .env
+```
+
+The default remote
+model is `openai/gpt-oss-120b`; set `OPENROUTER_MODEL` in `.env` to use another
+model available on OpenRouter. Start the app with:
+
+```bash
+streamlit run app.py
+```
 
 ## Current Capabilities
 

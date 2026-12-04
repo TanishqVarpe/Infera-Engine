@@ -1,10 +1,10 @@
 from langchain_core.messages import HumanMessage
-from core.models import get_groq_llm
+from core.models import get_openrouter_llm
 
 
 def plan_research(topic: str) -> list[str]:
     """Planner Agent: Decides the key research questions."""
-    llm = get_groq_llm()
+    llm = get_openrouter_llm()
 
     prompt = f"""You are a senior intelligence planner.
 Break down the following developing topic into 3 focused research questions that will help generate high-quality future scenarios.

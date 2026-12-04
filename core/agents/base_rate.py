@@ -1,4 +1,4 @@
-from core.models import get_groq_llm, invoke_structured_output
+from core.models import get_openrouter_llm, invoke_structured_output
 from core.state import BaseRateEstimate
 from core.agents.entity import entity_card_to_context
 
@@ -9,7 +9,7 @@ def estimate_base_rate_for_scenario(
     time_horizon: str,
 ) -> BaseRateEstimate:
     """Per-scenario base rate, matched to THIS forecast's direction and scale."""
-    llm = get_groq_llm()
+    llm = get_openrouter_llm()
     entity_ctx = entity_card_to_context(entity_card)
 
     prompt = f"""You are a base-rate forecasting specialist for ONE specific scenario.

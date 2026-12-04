@@ -47,8 +47,8 @@ run_btn = st.button("Run Analysis", type="primary")
 if run_btn:
     if not topic.strip():
         st.warning("Enter a topic first.")
-    elif not os.getenv("GROQ_API_KEY"):
-        st.error("GROQ_API_KEY missing")
+    elif not os.getenv("OPENROUTER_API_KEY"):
+        st.error("OPENROUTER_API_KEY missing")
     else:
         graph = build_infera_graph()
 

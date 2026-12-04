@@ -1,5 +1,5 @@
 from langchain_core.messages import HumanMessage
-from core.models import get_groq_llm
+from core.models import get_openrouter_llm
 
 
 def critique_scenarios(topic: str, scenarios_text: str, research: str) -> str:
@@ -7,7 +7,7 @@ def critique_scenarios(topic: str, scenarios_text: str, research: str) -> str:
     Red Team critic — qualitative only.
     Must NOT assign High/Medium/Low or numeric scores.
     """
-    llm = get_groq_llm()
+    llm = get_openrouter_llm()
 
     prompt = f"""You are a Red Team critic reviewing forecasting scenarios.
 

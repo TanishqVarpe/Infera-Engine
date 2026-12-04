@@ -3,7 +3,7 @@ import json
 from typing import TypeVar
 
 from langchain_ollama import ChatOllama
-from langchain_groq import ChatGroq
+from langchain_openai import ChatOpenAI
 from langchain_core.exceptions import OutputParserException
 from langchain_core.language_models import BaseChatModel
 from langchain_core.messages import HumanMessage
@@ -21,11 +21,12 @@ def get_local_llm():
     )
 
 
-def get_groq_llm():
-    return ChatGroq(
-        model="openai/gpt-oss-20b",
+def get_openrouter_llm():
+    return ChatOpenAI(
+        model=os.getenv("OPENROUTER_MODEL", "openai/gpt-oss-120b"),
         temperature=0.2,
-        api_key=os.getenv("GROQ_API_KEY"),
+        api_key=os.getenv("OPENROUTER_API_KEY"),
+        base_url="https://openrouter.ai/api/v1",
     )
 
 
