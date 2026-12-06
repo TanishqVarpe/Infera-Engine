@@ -16,6 +16,7 @@ def save_run(topic: str, result: dict) -> str:
     data = {
         "topic": topic,
         "timestamp": datetime.utcnow().isoformat() + "Z",
+        "entity_card": result.get("entity_card"),
         "analysis": result.get("analysis", ""),
         "research": result.get("research", ""),
         "uncertainties": result.get("uncertainties", ""),

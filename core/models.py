@@ -2,7 +2,6 @@ import os
 import json
 from typing import TypeVar
 
-from langchain_ollama import ChatOllama
 from langchain_openai import ChatOpenAI
 from langchain_core.exceptions import OutputParserException
 from langchain_core.language_models import BaseChatModel
@@ -11,14 +10,6 @@ from pydantic import BaseModel
 
 
 StructuredModel = TypeVar("StructuredModel", bound=BaseModel)
-
-
-def get_local_llm():
-    return ChatOllama(
-        model="qwen3:8b",
-        base_url="http://localhost:11434",
-        temperature=0.3,
-    )
 
 
 def get_openrouter_llm():

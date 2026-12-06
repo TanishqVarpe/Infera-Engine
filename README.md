@@ -90,6 +90,9 @@ Each agent performs a single responsibility and communicates through structured 
 ```
 Infera-Engine/
 
+├── frontend/
+│   └── src/
+├── api.py
 ├── core/
 │   ├── agents/
 │   ├── nodes/
@@ -113,7 +116,7 @@ Infera-Engine/
 ### Backend
 
 - Python
-- Streamlit
+- FastAPI
 
 ### Agent Orchestration
 
@@ -122,7 +125,6 @@ Infera-Engine/
 ### Language Models
 
 - OpenRouter API
-- Ollama (local models)
 
 ### Knowledge Representation
 
@@ -130,13 +132,14 @@ Infera-Engine/
 
 ### Frontend
 
-- Streamlit
+- React
+- Vite
 
 ---
 
 ## Setup
 
-Create and activate a virtual environment, then install the dependencies:
+Create and activate a virtual environment, then install the Python dependencies:
 
 ```bash
 python3 -m venv .venv
@@ -144,18 +147,24 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Copy `.env.example` to `.env`, then set your OpenRouter API key:
+Create `.env` and set your OpenRouter API key:
 
 ```bash
-cp .env.example .env
+OPENROUTER_API_KEY=your_key_here
 ```
 
-The default remote
-model is `openai/gpt-oss-120b`; set `OPENROUTER_MODEL` in `.env` to use another
-model available on OpenRouter. Start the app with:
+All analysis stages use OpenRouter. The default model is
+`openai/gpt-oss-120b`; set `OPENROUTER_MODEL` in `.env` to use another model
+available on OpenRouter. Start the backend and frontend in separate terminals:
 
 ```bash
-streamlit run app.py
+uvicorn api:app --reload
+```
+
+```bash
+cd frontend
+npm install
+npm run dev
 ```
 
 ## Current Capabilities

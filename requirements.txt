@@ -1,7 +1,8 @@
 langgraph
 langchain-core
-langchain-ollama
 langchain-openai
+fastapi
+uvicorn[standard]
 streamlit
 python-dotenv
 pydantic

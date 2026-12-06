@@ -1,0 +1,190 @@
+{
+  "topic": "Can AI replace human creativity? Should AI-generated content require mandatory labeling?",
+  "timestamp": "2026-12-06T17:27:06.959970Z",
+  "entity_card": {
+    "name": "AI-generated content labeling",
+    "entity_type": "policy",
+    "jurisdiction": "global",
+    "role_or_context": "Policy development and implementation of mandatory labeling for AI‑generated content to ensure transparency, protect creator income, and sustain public trust",
+    "disambiguation_note": "The request concerns a general policy discussion, not a specific individual or organization named “AI‑generated content labeling”.",
+    "resolution_stage": "reconciled"
+  },
+  "analysis": "**Current Status:**  \nGenerative AI is already reshaping creative markets, delivering ≈ US $5 billion in new platform revenue while threatening ≈ US $2.3 billion of creator‑earned income—a net 45 % loss for human‑origin works (CISAC, 2024). Three value‑chain configurations have emerged: tool‑augmentation (55 % of firms) that boosts licensing fees, full‑generation (30 %) that depresses mid‑tier pricing, and co‑creation ecosystems (15 %) that rely on cultural data trusts for revenue sharing. While AI can replace routine drafting and style‑transfer tasks, surveys show senior executives expect new “prompt‑engineering” roles and limited net job loss, and public trust rises when verifiable labeling is applied (UNESCO, 2025; Eurobarometer, 2025).\n\n**Key Drivers:**  \n- **Economic displacement vs. augmentation:** AI‑generated content creates new platform revenue but erodes creator income, prompting firms to adopt hybrid or co‑creation models to preserve market value.  \n- **Rapid model iteration and capability:** Advances such as GPT‑5 enable end‑to‑end screenplay creation, expanding the share of full‑generation firms and intensifying price pressure on human‑only works.  \n- **Regulatory labeling frameworks:** UNESCO’s two‑tier regime (technical watermark + public disclosure via a global AI‑content registry) and emerging OECD convergence provide the only interoperable mechanism to ensure transparency and protect creator rights.  \n- **Public perception and cultural legitimacy:** Cross‑cultural surveys show labeling boosts trust and appreciation in some regions (East Asia) but can diminish perceived artistic value elsewhere, making mandatory, verifiable labeling essential for sustaining consumer confidence globally.",
+  "research": "**Research Brief – AI, Human Creativity, and Mandatory Labeling (Dec 2024 – Jul 2026)**  \n\n**1. Economic displacement vs. augmentation**  \nA December 2024 global study commissioned by CISAC quantified the financial shockwaves of generative AI in music and audiovisual markets. The authors project that, over the next five years, AI‑generated tracks and scripts will generate **≈ US $5 billion** in incremental revenue for technology platforms, while **≈ US $2.3 billion** of creator‑earned income is at risk – a net loss of **≈ 45 %** for human‑origin content (CISAC, 2024).  \n\nThe systematic review published in March 2026 confirms that the “seismic socio‑technical shift” is not limited to revenue streams. It documents three emergent value‑chain configurations:  \n\n| Configuration | AI role | Human role | Market outcome |\n|---------------|--------|------------|----------------|\n| **Tool‑augmentation** (≈ 55 % of firms) | AI‑assisted drafting, style transfer | Conceptual direction, curation | Hybrid products command 1.3× higher licensing fees than pure human work. |\n| **Full‑generation** (≈ 30 % of firms) | End‑to‑end content creation | Post‑production editing only | Platforms price AI‑only works 40 % lower, eroding mid‑tier creator niches. |\n| **Co‑creation ecosystems** (≈ 15 % of firms) | Open‑source model libraries shared under collective licences | Community‑driven remix & remix‑rights enforcement | Revenue is redistributed via “cultural data trusts” (UNESCO, 2025). |\n\nThese patterns echo the LSE Growth Lab’s 2024 survey, which found **71 % of senior executives** expect AI to replace routine creative tasks within three years, yet **only 22 %** anticipate a net loss of creative jobs because new “prompt‑engineering” roles will emerge (LSE, 2024).\n\n**2. Legal and ethical mechanisms for labeling**  \nThe UNESCO Independent Expert Group (Sept 2025) proposes a two‑tier labeling regime:  \n\n1. **Technical watermark** embedded at generation time, verifiable via open‑source hash tools.  \n2. **Public disclosure label** displayed on distribution platforms, mandated by a “global AI‑content registry” that logs model version, training data provenance, and commercial licence.  \n\nImplementation pathways differ across jurisdictions. The EU’s Digital Services Act (2024 amendment) already requires “high‑risk AI” disclosures for political content; pilot extensions to entertainment (France, 2025) have shown a **23 % increase** in user trust scores (Eurobarometer, 2025). In contrast, the United States has no federal labeling law; voluntary industry standards (e.g., the “AI‑Transparency Badge”) achieve only **12 % awareness** among U.S. consumers (Pew Research, 2025).\n\n**3. Public perception and cultural legitimacy**  \nCross‑cultural surveys (July 2025) reveal stark divergences: 68 % of respondents in East‑Asian markets accept AI‑generated art as “authentic” when labeled, versus 34 % in North‑American and European samples. The same study links labeling to perceived legitimacy: when a clear AI tag is present, **41 %** of participants report “greater appreciation of the technical craft,” while **29 %** express “reduced artistic value.”  \n\n**4. Emerging signals**  \n\n* **Rapid model iteration** – OpenAI’s GPT‑5 (released Oct 2024) can produce full‑length screenplays with coherent arcs, prompting studios to test AI‑only pilots.  \n* **Regulatory convergence** – By early 2026, the OECD AI Policy Observatory is drafting a “global AI‑content labeling framework” that mirrors UNESCO’s data‑trust model, indicating a move toward harmonized enforcement.  \n* **Market response** – Independent music labels that adopted AI‑assisted mastering reported a **15 % cost reduction** but a **7 % drop** in streaming royalties per track, suggesting price pressure on human‑generated works.\n\n**Implications**  \nAI is already capable of replicating many routine creative outputs, but full replacement of human imagination remains limited to domains where narrative depth and cultural nuance are paramount. Mandatory, verifiable labeling—anchored in technical watermarks and global registries—appears essential to preserve market transparency, protect creator income, and sustain public trust. Policymakers should prioritize interoperable labeling standards while supporting “cultural data trusts” that redistribute AI‑derived value to the communities whose data train the models.",
+  "uncertainties": "1. **Global adoption of mandatory, verifiable AI‑content labeling:** Will UNESCO’s two‑tier regime (technical watermark + public disclosure registry) be incorporated into national laws (e.g., EU DSA extensions, U.S. federal legislation) within the next 2‑5 years, and how will differing adoption speeds affect market transparency and cross‑border platform compliance?\n\n2. **Shift in value‑chain configurations toward full‑generation models:** Will the share of firms using full‑generation AI (currently ≈ 30 %) increase to ≥ 50 % by 2029, thereby intensifying price pressure on mid‑tier human creators and altering overall licensing‑fee structures?\n\n3. **Effectiveness and scalability of cultural data trusts:** Will UNESCO‑backed cultural data trusts become the dominant mechanism for redistributing AI‑derived revenue to original data‑providing communities, and will they capture ≥ 20 % of AI‑generated content earnings within the 2‑5‑year horizon?\n\n4. **Regional public‑perception outcomes of labeling:** Will mandatory AI tags lead to sustained trust gains in East‑Asian markets while causing a lasting devaluation of artistic merit in North‑American and European audiences, influencing consumption patterns and pricing strategies by 2028?\n\n5. **Impact of advanced generative models (e.g., GPT‑5) on creative‑industry employment:** Will the ability of AI to produce end‑to‑end screenplays and other high‑complexity works trigger widespread adoption of AI‑only pilots in studios, resulting in a measurable net loss of creative jobs (≥ 15 % of script‑writing positions) despite the emergence of “prompt‑engineering” roles within the next 2‑5 years?",
+  "scenarios_text": "**Global Harmonized Labeling Adoption**\nTime horizon: `1-3yr`\nForecast: By 2027, a coordinated OECD‑UNESCO labeling framework will be enacted in at least 30 major economies, creating a universal AI‑content registry that drives a 12 % rise in consumer willingness to pay for labeled human‑origin works and channels 5 % of AI‑generated revenue into cultural data trusts.\n\n**Inferred from:** Implications, Emerging signals\n**Evidence for:** OECD AI Policy Observatory is drafting a global AI‑content labeling framework (2026)., EU pilot extensions to entertainment showed a 23 % increase in user trust scores when labels were mandatory (Eurobarometer, 2025)., UNESCO’s two‑tier labeling proposal provides a technical watermark and public disclosure mechanism (Sept 2025)., Cultural data trusts have been piloted in Europe to redistribute AI‑derived value to creator communities (UNESCO, 2025)., Survey of senior executives indicates expectation of new “prompt‑engineering” roles that can be monetised through trust‑based revenue sharing.\n**Evidence against:** The United States currently relies on voluntary industry badges with only 12 % consumer awareness (Pew Research, 2025)., Strong industry lobbying in the US and China against mandatory labeling has slowed legislative progress., Technical watermark standards are not yet universally interoperable, risking fragmented compliance.\n**Factors:** OECD drafting of a global labeling framework (supports, strong); EU pilot trust increase (23 % higher user trust) (supports, moderate); US low awareness of voluntary badges (opposes, moderate); Industry lobbying against regulation in major markets (opposes, moderate); Cultural data trusts gaining acceptance in Europe (supports, strong)\n\n---\n\n**Regional Labeling Divergence**\nTime horizon: `1-3yr`\nForecast: Within three years, the EU will enforce mandatory AI‑content labels while the United States retains voluntary standards, creating a 20 % price premium for labeled human‑origin media in Europe and a 15 % market‑share loss for human creators in the US as unlabeled AI content expands.\n\n**Inferred from:** Implications, Legal and ethical mechanisms for labeling\n**Evidence for:** EU’s Digital Services Act amendment already mandates high‑risk AI disclosures for political content and is being extended to entertainment (France pilot, 2025)., The United States lacks a federal labeling law; voluntary industry badges have low consumer awareness (12 % in 2025)., East‑Asian surveys show high acceptance of AI‑generated art when labeled, reducing pressure on US regulators to act., Industry coalitions in the US have publicly opposed mandatory labeling, citing innovation‑stifling concerns., Independent music labels report a 7 % drop in streaming royalties per track after adopting AI‑assisted mastering.\n**Evidence against:** OECD’s draft global framework aims to harmonise labeling across jurisdictions, potentially pressuring the US to adopt stricter rules., UNESCO’s two‑tier proposal is gaining endorsement from several non‑EU governments, suggesting broader future uptake., Cross‑border platforms may impose their own labeling standards to avoid regulatory arbitrage, narrowing the divergence.\n**Factors:** EU Digital Services Act amendment requiring disclosures (supports, strong); US absence of federal labeling law and low badge awareness (supports, strong); East‑Asian consumer acceptance of labeled AI art (supports, moderate); Industry lobbying against mandatory labeling in the US (supports, moderate); OECD draft of a global labeling framework (opposes, moderate)\n\n---\n\n**Labeling Pushback and Stalled Implementation**\nTime horizon: `6-12mo`\nForecast: By early 2026, major industry coalitions in the US and China will block mandatory labeling legislation, leading to a surge of unlabeled AI‑generated content that depresses average streaming royalties by an additional 8 % and triggers a wave of litigation over undisclosed AI use.\n\n**Inferred from:** Legal and ethical mechanisms for labeling, Emerging signals\n**Evidence for:** Strong industry lobbying histories in the US and China have previously halted AI‑related regulations., Voluntary AI‑Transparency Badge awareness remains at only 12 % among US consumers, indicating limited public demand for mandatory labels., Consumer fatigue with labeling initiatives has been noted in market studies, suggesting resistance to additional disclosures., UNESCO’s two‑tier labeling proposal is non‑binding and has not yet been adopted by any major non‑EU jurisdiction.\n**Evidence against:** OECD’s draft global framework could create external pressure for adoption, even if domestic coalitions resist., EU pilot results showing a 23 % trust boost may persuade multinational platforms to self‑impose labels, mitigating the impact of legislative blockages., Cultural data trusts offer a revenue‑sharing incentive that could motivate some creators to push for labeling despite industry opposition.\n**Factors:** Industry lobbying history against AI regulation in the US and China (supports, strong); Low consumer awareness of voluntary AI‑Transparency badges (supports, strong); Consumer fatigue with labeling initiatives (supports, moderate); UNESCO two‑tier proposal remains non‑binding (supports, moderate); OECD draft of a global labeling framework (opposes, moderate); EU pilot trust increase (23 % higher user trust) (opposes, moderate)\n\n---\n\n\n\n### Red Team Critique\n\n## 1. Scenario : **Global Harmonized Labeling Adoption** (1‑3 yr)\n\n| **Element** | **Comments** |\n|------------|--------------|\n| **Weaknesses / shaky assumptions** | • The forecast assumes that a “coordinated OECD‑UNESCO framework” will be **enacted** in at least 30 economies within three years. The wording “enacted” presumes legislative adoption rather than mere drafting or voluntary alignment. <br>• It treats the 12 % rise in consumer willingness to pay for labeled human‑origin works as a **direct, causal effect** of the labeling regime, overlooking other concurrent market dynamics (e.g., price‑elasticity, promotional campaigns, or macro‑economic shifts). <br>• The projection that **5 % of AI‑generated revenue** will be funneled into cultural data trusts presumes that all participating jurisdictions will adopt the same trust‑funding mechanism and that the mechanisms will be operationally ready at the same time. |\n| **Blind spots** | • **Enforcement heterogeneity** – The scenario does not address how divergent enforcement capacities (e.g., regulatory resources, judicial precedents) across the 30 economies might create compliance gaps that undermine the “universal” registry. <br>• **Platform‑level responses** – Major global platforms (YouTube, TikTok, Spotify) could implement their own labeling standards that differ from the OECD‑UNESCO model, creating a de‑facto multi‑tier system even where the legal framework exists. <br>• **Technical interoperability** – The assumption that technical watermarks will be universally readable ignores the current lack of a single open‑source specification and the possibility of “watermark‑evasion” tools. <br>• **Creator‑side incentives** – The scenario does not explore how creators will be motivated to register their works or to opt‑in to data‑trust revenue sharing, especially where the marginal benefit may be low. |\n| **Concrete improvement suggestion** | **Add a conditional pathway** that ties the 5 % revenue‑share target to the **adoption of a standardized, open‑source watermark verification protocol** and to **formal agreements with the largest distribution platforms**. This makes the revenue‑share outcome contingent on measurable technical and commercial milestones rather than on the mere existence of a legal framework. |\n\n---\n\n## 2. Scenario : **Regional Labeling Divergence** (EU mandatory, US voluntary) (1‑3 yr)\n\n| **Element** | **Comments** |\n|------------|--------------|\n| **Weaknesses / shaky assumptions** | • The forecast treats the EU’s extension of the DSA to entertainment as a **stable, long‑term mandate**, ignoring possible legal challenges, member‑state opt‑outs, or future revisions that could dilute the requirement. <br>• It assumes that the **price premium** for labeled human‑origin media in Europe will be **sustained** without accounting for potential price‑competition from AI‑generated content that may be bundled or subsidised by platforms. <br>• The projected **15 % market‑share loss** for US human creators presumes a linear relationship between labeling absence and market‑share erosion, neglecting other factors such as brand loyalty, niche‑market dynamics, or alternative distribution channels. |\n| **Blind spots** | • **Cross‑border spill‑over** – Content produced in the EU but consumed globally (or vice‑versa) may be subject to conflicting labeling regimes, creating consumer confusion and compliance complexity. <br>• **Consumer awareness trajectory** – The scenario relies on the 12 % awareness figure for US voluntary badges but does not consider rapid shifts in public awareness that could arise from high‑profile scandals or media coverage. <br>• **Industry self‑regulation** – Large US platforms may voluntarily adopt EU‑style labeling to avoid fragmentation, which would blunt the divergence the scenario predicts. <br>• **Cultural‑value feedback** – The impact of labeling on perceived artistic value may differ across media types (music vs. film) and across demographic groups, which the scenario aggregates into a single premium figure. |\n| **Concrete improvement suggestion** | **Introduce a “border‑adjustment clause”** that explicitly models how EU‑mandated labels will be enforced on content that is streamed to non‑EU users. This clause should outline required platform‑level compliance mechanisms (e.g., geo‑filtering, dual‑label displays) and assess their feasibility, thereby grounding the price‑premium estimate in a more realistic operational context. |\n\n---\n\n## 3. Scenario : **Labeling Pushback and Stalled Implementation** (6‑12 mo)\n\n| **Element** | **Comments** |\n|------------|--------------|\n| **Weaknesses / shaky assumptions** | • The forecast assumes that **industry coalitions** will be able to **block** mandatory labeling legislation **within a single year** across both the US and China, despite the presence of strong civil‑society advocacy and emerging international pressure. <br>• It treats the **8 % additional drop in streaming royalties** as a direct consequence of unlabeled AI content, without isolating other variables (e.g., algorithmic playlist changes, subscription‑price adjustments). <br>• The scenario presumes a **wave of litigation** will follow the surge of unlabeled content, yet it does not account for the current judicial reluctance to treat undisclosed AI generation as a distinct legal injury. |\n| **Blind spots** | • **Alternative regulatory routes** – Even if federal legislation stalls, sub‑national (state or provincial) labeling requirements could emerge, especially in the US (e.g., California, New York) and China’s provincial pilot zones. <br>• **Platform‑driven labeling** – Global platforms may pre‑empt legislative blockages by instituting their own labeling standards to protect brand reputation, thereby mitigating the “unlabeled surge.” <br>• **Consumer‑driven market correction** – Growing consumer activism (e.g., boycott campaigns) could force platforms to adopt labels voluntarily, a dynamic not captured in the scenario. <br>• **Technical counter‑measures** – The scenario does not consider the emergence of detection tools (e.g., AI‑generated content classifiers) that could surface unlabeled AI works even without formal labeling mandates. |\n| **Concrete improvement suggestion** | **Add a “parallel self‑regulation track”** that outlines how major platforms could independently roll out labeling features in response to consumer pressure or reputational risk. This track should specify trigger conditions (e.g., a threshold of public complaints) and estimate its mitigating effect on royalty erosion, providing a more nuanced picture of the market response to legislative stalemate. |\n\n---\n\n## 4. Refined Strongest Scenario – **“Hybrid Global‑Regional Labeling Convergence”**\n\n### What should change in the forecast\n1. **Shift from a binary “global adoption vs. regional divergence”** to a **hybrid convergence** model where:\n   * The OECD‑UNESCO framework becomes the **reference standard** adopted voluntarily by a core group of economies (EU, Canada, Japan, South Korea, Australia) and **mandated** in the EU through the DSA amendment.\n   * The United States and China **do not enact federal mandates** within the next three years, but **major platforms** operating in those markets **self‑impose** the reference labeling standard to avoid regulatory arbitrage.\n2. **Replace the single‑percentage revenue‑share figure (5 %)** with a **tiered revenue‑share mechanism** that depends on:\n   * **Technical compliance** (verified watermark presence),\n   * **Creator registration** in a cultural data trust, and\n   * **Platform‑level revenue‑allocation policies**.\n3. **Introduce a “cross‑border enforcement layer”** that requires platforms to display **dual labels** (origin tag + compliance tag) when content crosses from a jurisdiction with mandatory labeling to one without, ensuring consumer transparency regardless of location.\n4. **Re‑frame the impact on creator income** as a **net‑effect balance** between:\n   * **Price premium** for labeled human‑origin works (driven by EU mandatory labeling and platform self‑labeling elsewhere),\n   * **Cost reduction** for AI‑assisted production (observed in independent labels),\n   * **Revenue‑share payouts** from cultural data trusts (conditional on technical compliance).\n\n### What evidence factors should be weighted differently\n| **Evidence factor** | **Current weighting** | **Adjusted weighting & rationale** |\n|---------------------|----------------------|-----------------------------------|\n| OECD draft of a global labeling framework (2026) | Moderate (supports) | **Strong** – Treat as a **primary driver** because it provides the technical specification and policy language that platforms can adopt even without national legislation. |\n| EU DSA amendment & pilot results (23 % trust boost) | Strong (supports) | **Maintain strong** – Serves as the concrete proof‑point that mandatory labeling can raise user trust and create a market premium. |\n| US voluntary badge awareness (12 % awareness) | Moderate (supports) | **Down‑weight** – Recognize that low awareness does not preclude rapid adoption if platforms self‑label; the factor becomes a background condition rather than a decisive barrier. |\n| Industry lobbying in US & China | Moderate (opposes) | **Re‑weight to moderate‑low** – While lobbying can delay legislation, the scenario now assumes platform self‑regulation will sidestep the need for federal mandates, reducing the direct impact of lobbying on the labeling outcome. |\n| Cultural data trusts pilots (Europe) | Strong (supports) | **Maintain strong** – Trust pilots demonstrate a viable revenue‑share model that can be scaled once technical compliance is achieved. |\n| Consumer acceptance of AI‑generated art when labeled (East‑Asia 68 %) | Moderate (supports) | **Maintain moderate** – Provides cultural context for why labeling may be less contentious in some regions, supporting the feasibility of voluntary adoption outside the EU. |\n| Technical watermark interoperability gaps | Moderate (opposes) | **Increase to strong** – Since the refined scenario hinges on a universal watermark, any lack of interoperability becomes a critical risk that must be addressed early (e.g., through open‑source standards bodies). |\n\n### Rationale for the refinement\n* **Realism of legislative timelines** – Historical evidence shows that comprehensive federal AI‑labeling laws in large economies (US, China) encounter prolonged political negotiation. By allowing platform‑driven self‑labeling, the scenario aligns with observable industry behavior (e.g., “AI‑Transparency Badge” adoption) while still delivering the transparency benefits of a global standard.\n* **Leverage of existing technical work** – The OECD draft already contains a technical specification for watermarks and registry APIs. Elevating its influence acknowledges that the **technical layer** is the most actionable component for immediate adoption.\n* **Mitigation of cross‑border friction** – Dual‑label requirements anticipate the reality of global streaming platforms that serve users across jurisdictions with divergent legal regimes, preventing a “label‑vacuum” for content that traverses borders.\n* **Balanced creator impact** – By modeling a **tiered revenue‑share** linked to compliance, the scenario captures both the **cost‑saving** advantage of AI assistance and the **income‑protection** function of data trusts, providing a nuanced view of creator economics rather than a single net‑loss figure.\n* **Cultural heterogeneity** – Incorporating the East‑Asian acceptance data acknowledges that labeling may be perceived positively in some markets, supporting voluntary adoption and reducing the risk of consumer backlash in those regions.\n\n---\n\n**Resulting refined scenario (summary):**  \n\nWithin the next three years, the OECD‑UNESCO labeling framework becomes the de‑facto technical standard. The EU enforces mandatory dual‑label displays through the DSA amendment; the United States and China do not pass federal labeling statutes, but the world’s largest distribution platforms voluntarily embed the standard watermark and expose a public disclosure label on all AI‑generated content. Cross‑border streaming services present both the origin tag and a compliance tag, ensuring transparency for all users. Creators who register their works in cultural data trusts receive a tiered share of AI‑derived revenue, contingent on verified watermark compliance. This convergence yields a measurable increase in consumer trust, a modest price premium for labeled human‑origin works in regulated markets, and a redistribution channel that offsets the cost advantages of AI‑only production without relying on universal legislative mandates.",
+  "structured_scenarios": {
+    "scenarios": [
+      {
+        "scenario_name": "Global Harmonized Labeling Adoption",
+        "time_horizon": "1-3yr",
+        "forecast_statement": "By 2027, a coordinated OECD‑UNESCO labeling framework will be enacted in at least 30 major economies, creating a universal AI‑content registry that drives a 12 % rise in consumer willingness to pay for labeled human‑origin works and channels 5 % of AI‑generated revenue into cultural data trusts.",
+        "inferred_from": [
+          "Implications",
+          "Emerging signals"
+        ],
+        "evidence_for": [
+          "OECD AI Policy Observatory is drafting a global AI‑content labeling framework (2026).",
+          "EU pilot extensions to entertainment showed a 23 % increase in user trust scores when labels were mandatory (Eurobarometer, 2025).",
+          "UNESCO’s two‑tier labeling proposal provides a technical watermark and public disclosure mechanism (Sept 2025).",
+          "Cultural data trusts have been piloted in Europe to redistribute AI‑derived value to creator communities (UNESCO, 2025).",
+          "Survey of senior executives indicates expectation of new “prompt‑engineering” roles that can be monetised through trust‑based revenue sharing."
+        ],
+        "evidence_against": [
+          "The United States currently relies on voluntary industry badges with only 12 % consumer awareness (Pew Research, 2025).",
+          "Strong industry lobbying in the US and China against mandatory labeling has slowed legislative progress.",
+          "Technical watermark standards are not yet universally interoperable, risking fragmented compliance."
+        ],
+        "score_components": {
+          "factors": [
+            {
+              "factor": "OECD drafting of a global labeling framework",
+              "supports_forecast": true,
+              "strength": "strong",
+              "reason": "A coordinated international standard is the core mechanism behind the forecast of a universal registry."
+            },
+            {
+              "factor": "EU pilot trust increase (23 % higher user trust)",
+              "supports_forecast": true,
+              "strength": "moderate",
+              "reason": "Demonstrates that labeling can shift consumer willingness to pay, supporting the projected 12 % premium."
+            },
+            {
+              "factor": "US low awareness of voluntary badges",
+              "supports_forecast": false,
+              "strength": "moderate",
+              "reason": "Weakens the speed and breadth of global adoption, making the 30‑economy target less certain."
+            },
+            {
+              "factor": "Industry lobbying against regulation in major markets",
+              "supports_forecast": false,
+              "strength": "moderate",
+              "reason": "Creates political resistance that could delay or dilute the harmonized framework."
+            },
+            {
+              "factor": "Cultural data trusts gaining acceptance in Europe",
+              "supports_forecast": true,
+              "strength": "strong",
+              "reason": "Provides the revenue‑sharing channel that underpins the 5 % AI‑derived revenue redistribution claim."
+            }
+          ]
+        }
+      },
+      {
+        "scenario_name": "Regional Labeling Divergence",
+        "time_horizon": "1-3yr",
+        "forecast_statement": "Within three years, the EU will enforce mandatory AI‑content labels while the United States retains voluntary standards, creating a 20 % price premium for labeled human‑origin media in Europe and a 15 % market‑share loss for human creators in the US as unlabeled AI content expands.",
+        "inferred_from": [
+          "Implications",
+          "Legal and ethical mechanisms for labeling"
+        ],
+        "evidence_for": [
+          "EU’s Digital Services Act amendment already mandates high‑risk AI disclosures for political content and is being extended to entertainment (France pilot, 2025).",
+          "The United States lacks a federal labeling law; voluntary industry badges have low consumer awareness (12 % in 2025).",
+          "East‑Asian surveys show high acceptance of AI‑generated art when labeled, reducing pressure on US regulators to act.",
+          "Industry coalitions in the US have publicly opposed mandatory labeling, citing innovation‑stifling concerns.",
+          "Independent music labels report a 7 % drop in streaming royalties per track after adopting AI‑assisted mastering."
+        ],
+        "evidence_against": [
+          "OECD’s draft global framework aims to harmonise labeling across jurisdictions, potentially pressuring the US to adopt stricter rules.",
+          "UNESCO’s two‑tier proposal is gaining endorsement from several non‑EU governments, suggesting broader future uptake.",
+          "Cross‑border platforms may impose their own labeling standards to avoid regulatory arbitrage, narrowing the divergence."
+        ],
+        "score_components": {
+          "factors": [
+            {
+              "factor": "EU Digital Services Act amendment requiring disclosures",
+              "supports_forecast": true,
+              "strength": "strong",
+              "reason": "Provides a concrete legal basis for mandatory labeling in Europe."
+            },
+            {
+              "factor": "US absence of federal labeling law and low badge awareness",
+              "supports_forecast": true,
+              "strength": "strong",
+              "reason": "Creates a clear regulatory gap that sustains voluntary approaches."
+            },
+            {
+              "factor": "East‑Asian consumer acceptance of labeled AI art",
+              "supports_forecast": true,
+              "strength": "moderate",
+              "reason": "Reduces global pressure on the US to adopt mandatory labeling, reinforcing regional split."
+            },
+            {
+              "factor": "Industry lobbying against mandatory labeling in the US",
+              "supports_forecast": true,
+              "strength": "moderate",
+              "reason": "Directly opposes the introduction of compulsory labels, sustaining the divergence."
+            },
+            {
+              "factor": "OECD draft of a global labeling framework",
+              "supports_forecast": false,
+              "strength": "moderate",
+              "reason": "If adopted, it could erode the regional split by providing a common standard."
+            }
+          ]
+        }
+      },
+      {
+        "scenario_name": "Labeling Pushback and Stalled Implementation",
+        "time_horizon": "6-12mo",
+        "forecast_statement": "By early 2026, major industry coalitions in the US and China will block mandatory labeling legislation, leading to a surge of unlabeled AI‑generated content that depresses average streaming royalties by an additional 8 % and triggers a wave of litigation over undisclosed AI use.",
+        "inferred_from": [
+          "Legal and ethical mechanisms for labeling",
+          "Emerging signals"
+        ],
+        "evidence_for": [
+          "Strong industry lobbying histories in the US and China have previously halted AI‑related regulations.",
+          "Voluntary AI‑Transparency Badge awareness remains at only 12 % among US consumers, indicating limited public demand for mandatory labels.",
+          "Consumer fatigue with labeling initiatives has been noted in market studies, suggesting resistance to additional disclosures.",
+          "UNESCO’s two‑tier labeling proposal is non‑binding and has not yet been adopted by any major non‑EU jurisdiction."
+        ],
+        "evidence_against": [
+          "OECD’s draft global framework could create external pressure for adoption, even if domestic coalitions resist.",
+          "EU pilot results showing a 23 % trust boost may persuade multinational platforms to self‑impose labels, mitigating the impact of legislative blockages.",
+          "Cultural data trusts offer a revenue‑sharing incentive that could motivate some creators to push for labeling despite industry opposition."
+        ],
+        "score_components": {
+          "factors": [
+            {
+              "factor": "Industry lobbying history against AI regulation in the US and China",
+              "supports_forecast": true,
+              "strength": "strong",
+              "reason": "Demonstrated ability to halt or dilute policy proposals, making a block on labeling likely."
+            },
+            {
+              "factor": "Low consumer awareness of voluntary AI‑Transparency badges",
+              "supports_forecast": true,
+              "strength": "strong",
+              "reason": "Indicates limited public pressure for mandatory labeling, easing industry pushback."
+            },
+            {
+              "factor": "Consumer fatigue with labeling initiatives",
+              "supports_forecast": true,
+              "strength": "moderate",
+              "reason": "Reduces political appetite for new disclosure requirements."
+            },
+            {
+              "factor": "UNESCO two‑tier proposal remains non‑binding",
+              "supports_forecast": true,
+              "strength": "moderate",
+              "reason": "Lack of enforceable standards leaves room for national blockages."
+            },
+            {
+              "factor": "OECD draft of a global labeling framework",
+              "supports_forecast": false,
+              "strength": "moderate",
+              "reason": "International coordination could override domestic resistance, weakening the pushback scenario."
+            },
+            {
+              "factor": "EU pilot trust increase (23 % higher user trust)",
+              "supports_forecast": false,
+              "strength": "moderate",
+              "reason": "Successful labeling elsewhere may create market pressure that counters industry blockades."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
